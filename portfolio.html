@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ================= META ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | DJush Huhan</title>
+
+    <meta name="description"
+        content="Explore the creative portfolio of DJush Huhan. Personalized songs, original beats, music production and unforgettable musical experiences.">
+
+    <meta name="keywords"
+        content="DJush Huhan portfolio, music projects, original beats, personalized songs, music production portfolio, lyricist work, audio creation, custom song samples, Chennai music producer, creative music showcase">
+    <meta name="author" content="DJush Huhan">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="DJush Huhan Portfolio | Music Projects & Creative Work">
+    <meta property="og:description" content="Discover the creative portfolio of DJush Huhan, featuring personalized songs, original beats, music production and unforgettable musical projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DJush Huhan">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DJush Huhan Portfolio | Music Projects & Creative Work">
+    <meta name="twitter:description" content="Discover the creative portfolio of DJush Huhan, featuring personalized songs, original beats, music production and unforgettable musical projects.">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .portfolio-hero{
+            padding:160px 30px 100px;
+            text-align:center;
+            max-width:1000px;
+            margin:auto;
+        }
+
+        .portfolio-hero h1{
+            font-size:4rem;
+            margin-bottom:20px;
+        }
+
+        .portfolio-hero h1 span{
+            color:var(--pink);
+        }
+
+        .portfolio-hero p{
+            color:var(--text-muted);
+            max-width:750px;
+            margin:auto;
+        }
+
+        .portfolio-gallery{
+            max-width:1200px;
+            margin:auto;
+            padding:80px 30px;
+        }
+
+        .gallery-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .gallery-card{
+            background:var(--card);
+            border:1px solid var(--border);
+            border-radius:30px;
+            overflow:hidden;
+            transition:.4s;
+        }
+
+        .gallery-card:hover{
+            transform:translateY(-10px);
+            box-shadow:var(--shadow);
+        }
+
+        .gallery-image{
+            height:220px;
+            background:linear-gradient(
+                135deg,
+                rgba(255,45,149,.25),
+                rgba(255,255,255,.05)
+            );
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .gallery-image i{
+            font-size:4rem;
+            color:var(--pink);
+        }
+
+        .gallery-content{
+            padding:30px;
+        }
+
+        .gallery-content h3{
+            margin-bottom:15px;
+        }
+
+        .gallery-content p{
+            color:var(--text-muted);
+            margin-bottom:20px;
+        }
+
+        .gallery-content a{
+            color:var(--pink);
+            text-decoration:none;
+            font-weight:600;
+        }
+
+        .creative-gallery{
+            max-width:1200px;
+            margin:auto;
+            padding:80px 30px;
+        }
+
+        .creative-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:25px;
+        }
+
+        .creative-card{
+            background:var(--card);
+            border:1px solid var(--border);
+            border-radius:25px;
+            overflow:hidden;
+            transition:transform .3s ease, box-shadow .3s ease;
+        }
+
+        .creative-card:hover{
+            transform:translateY(-10px);
+            box-shadow:var(--shadow);
+        }
+
+        .creative-card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+            display:block;
+        }
+
+        .creative-card p{
+            padding:18px 20px;
+            color:var(--text-muted);
+            font-size:.95rem;
+        }
+
+        @media(max-width:768px){
+            .portfolio-hero h1{
+                font-size:2.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="music-symbols"></div>
+
+<!-- ================= NAVIGATION ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span>DJush</span> Huhan
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="portfolio.html">Portfolio</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="portfolio-hero">
+
+    <span class="hero-tag">
+        🎶 Featured Creations
+    </span>
+
+    <h1>
+
+        Our <span>Portfolio</span>
+
+    </h1>
+
+    <p>
+
+        Explore the music, stories and creative experiences crafted by
+        DJush Huhan. Every project reflects passion, originality and emotion.
+
+    </p>
+
+</section>
+
+<!-- ================= FEATURED WORKS ================= -->
+
+<section class="portfolio-gallery">
+
+    <div class="section-title">
+
+        <span>Showcase</span>
+
+        <h2>Featured Projects</h2>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <!-- Personalized Songs -->
+        <div class="gallery-card">
+
+            <div class="gallery-image">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" alt="Heartfelt music studio" class="gallery-photo">
+            </div>
+
+            <div class="gallery-content">
+
+                <h3>Personalized Songs</h3>
+
+                <p>
+
+                    Custom-made songs designed around memories,
+                    relationships and emotions.
+
+                </p>
+
+                <a href="contact.html">View Project →</a>
+
+            </div>
+
+        </div>
+
+        <!-- Birthday Gifts -->
+        <div class="gallery-card">
+
+            <div class="gallery-image">
+                <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80" alt="Birthday music gift" class="gallery-photo">
+            </div>
+
+            <div class="gallery-content">
+
+                <h3>Birthday Music Gifts</h3>
+
+                <p>
+
+                    Heartwarming musical surprises that make
+                    birthdays unforgettable.
+
+                </p>
+
+                <a href="contact.html">View Project →</a>
+
+            </div>
+
+        </div>
+
+        <!-- Original Beats -->
+        <div class="gallery-card">
+
+            <div class="gallery-image">
+                <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e35?auto=format&fit=crop&w=900&q=80" alt="Original beats production" class="gallery-photo">
+            </div>
+
+            <div class="gallery-content">
+
+                <h3>Original Beats</h3>
+
+                <p>
+
+                    Unique soundscapes crafted to match every
+                    artist's identity and style.
+
+                </p>
+
+                <a href="contact.html">View Project →</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="creative-gallery">
+
+    <div class="section-title">
+
+        <span>Creative Extras</span>
+
+        <h2>Unique Visual Inspirations</h2>
+
+    </div>
+
+    <div class="creative-grid">
+
+        <div class="creative-card">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=80" alt="Creative music notes">
+            <p>Small visuals that reflect the rhythm of every creative project.</p>
+        </div>
+
+        <div class="creative-card">
+            <img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae?auto=format&fit=crop&w=900&q=80" alt="Music ideas on paper">
+            <p>Notes, sketches and imagery that inspire custom song creation.</p>
+        </div>
+
+        <div class="creative-card">
+            <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?auto=format&fit=crop&w=900&q=80" alt="Studio creative atmosphere">
+            <p>Atmosphere, light and textures that set the stage for new music.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <div class="about-grid">
+
+        <div class="about-card">
+
+            <i class="fa-solid fa-sliders"></i>
+
+            <h3>Music Production</h3>
+
+            <p>
+                From concept to completion, every track is crafted with precision and creativity.
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <i class="fa-solid fa-pen-nib"></i>
+
+            <h3>Lyrics Writing</h3>
+
+            <p>
+                Powerful words that transform feelings into meaningful stories.
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <i class="fa-solid fa-compact-disc"></i>
+
+            <h3>Mixing & Mastering</h3>
+
+            <p>
+                Professional sound enhancement for a polished final experience.
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <i class="fa-solid fa-wave-square"></i>
+
+            <h3>Sound Design</h3>
+
+            <p>
+                Unique sonic textures and creative audio experiences.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CLIENT HIGHLIGHTS ================= -->
+
+<section class="testimonials">
+
+    <div class="section-title">
+
+        <span>Highlights</span>
+
+        <h2>Client Favorites</h2>
+
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+
+            <h3>❤️ Love Story Song</h3>
+
+            <p>
+                A romantic custom composition created to celebrate a special relationship.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <h3>🎂 Birthday Surprise</h3>
+
+            <p>
+                Personalized birthday music that became a cherished memory.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <h3>🎧 Original Beat Collection</h3>
+
+            <p>
+                Modern beats developed for independent artists and creators.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MUSIC CATEGORIES ================= -->
+
+<section class="services-preview">
+
+    <div class="section-title">
+
+        <span>Categories</span>
+
+        <h2>Music We Create</h2>
+
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <i class="fa-solid fa-gift"></i>
+
+            <h3>Gift Songs</h3>
+
+            <p>
+                Meaningful songs designed as unforgettable gifts.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <h3>Romantic Songs</h3>
+
+            <p>
+                Melodies inspired by love and special connections.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="fa-solid fa-microphone"></i>
+
+            <h3>Artist Projects</h3>
+
+            <p>
+                Complete support for singers and independent musicians.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="fa-solid fa-film"></i>
+
+            <h3>Creative Media</h3>
+
+            <p>
+                Audio production for videos, campaigns and digital content.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <h2>
+
+            Let's Create Your Next Masterpiece 🎶
+
+        </h2>
+
+        <p>
+
+            Whether it's a gift song, an original beat or a full production,
+            DJush Huhan is ready to bring your vision to life.
+
+        </p>
+
+        <a href="contact.html" class="btn-primary">
+
+            Start Your Project
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <h2>DJush Huhan</h2>
+
+            <p>
+                Music Producer • Lyricist • Original Beat Creator
+            </p>
+
+            <p>
+                Turn Your Memories Into A Song.
+            </p>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+917358451311">7358451311</a>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                F/31, Sathya Moorthy Nagar,<br>
+                Nandanam, Chennai – 600035
+            </p>
+
+        </div>
+
+        <div class="footer-social">
+
+            <h3>Connect</h3>
+
+            <a href="https://instagram.com/djush_beat" target="_blank">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                @djush_beat
+
+            </a>
+
+            <p>
+
+                📩 Collabs – DM
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+
+            © 2026 DJush Huhan. All Rights Reserved.
+            Designed with ❤️ for music lovers.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
