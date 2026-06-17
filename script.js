@@ -160,6 +160,48 @@ document.addEventListener('keydown', (e) => {
 });
 
 
+/* ========= BOOKING FORM SEND TO EMAIL ========= */
+
+const bookingForm = document.querySelector(".contact-form form");
+
+if (bookingForm) {
+    bookingForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const fullName = bookingForm.querySelector('input[type="text"]')?.value.trim() || "";
+        const emailAddress = bookingForm.querySelector('input[type="email"]')?.value.trim() || "";
+        const phoneNumber = bookingForm.querySelector('input[type="tel"]')?.value.trim() || "";
+        const serviceNeeded = bookingForm.querySelector('select')?.value.trim() || "";
+        const projectDetails = bookingForm.querySelector('textarea')?.value.trim() || "";
+
+        if (!fullName || !emailAddress || !phoneNumber || !serviceNeeded || !projectDetails) {
+            alert("Please fill in all booking details before sending.");
+            return;
+        }
+
+        const recipientEmail = "dhanushdhanush19249@gmail.com";
+        const subject = `Booking Request from ${fullName}`;
+        const body = [
+            "New booking request from DJush Huhan website:",
+            `Name: ${fullName}`,
+            `Email: ${emailAddress}`,
+            `Phone: ${phoneNumber}`,
+            `Service Needed: ${serviceNeeded}`,
+            `Project Details: ${projectDetails}`
+        ].join("\n");
+
+        const mailtoUrl = `mailto:${recipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const openedWindow = window.open(mailtoUrl, "_self");
+
+        if (!openedWindow) {
+            window.location.href = mailtoUrl;
+        }
+
+        bookingForm.reset();
+    });
+}
+
+
 /* ========= SCROLL REVEAL ========= */
 
 const revealElements = document.querySelectorAll(
